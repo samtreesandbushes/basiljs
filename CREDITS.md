@@ -13,6 +13,8 @@ These keep their original authors and licences, and are **not** covered by the M
 | `AutomatedBook2022/basicBook.jsx`, `AutomatedBook2022/10pageExample.jsx`, `comic/comic_singlePage.jsx`, `comic/comic_multiplePages.jsx` | Built on Golan Levin's *simplebasilbook* example. Sam's changes are MIT |
 | All scripts | Run on [basil.js](https://basiljs.ch/), developed at the Basel School of Design |
 | `first tests.pdf` | Sample text from the *Non Flowers* project, used to test the type effects |
+| `docs/non-flowers-*.jpg` | Photos of *Non-flowers*, a publication with Thomas Pausz |
+| `docs/traktorinn-sinfonia.jpg` | Sleeve of Guðmundur Steinn Gunnarsson's *Sinfónía* LP, released on Traktorinn |
 | Other files in `AutomatedBook2022/data/` and `comic/data/` | Sample text and images used for testing; they belong to their authors and are not licensed for reuse |
 
 The example PDFs and the images in `docs/` show layouts made by these scripts, but contain the sample text above, so they are shared for illustration only.

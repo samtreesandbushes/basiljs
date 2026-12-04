@@ -7,6 +7,16 @@ Generative graphic design scripts for Adobe InDesign, written with [basil.js](ht
 
 *Examples from [`first tests.pdf`](first%20tests.pdf) and [`AutomatedBook2022/example001.pdf`](AutomatedBook2022/example001.pdf): random type effects, randomly rotated text frames, and an automatically generated book.*
 
+### In print
+
+<img src="docs/non-flowers-yellow.jpg" width="48%"> <img src="docs/non-flowers-spread.jpg" width="48%">
+
+*Non-flowers*, a publication with Thomas Pausz: pages laid out with basil.js and p5.js and printed on a risograph.
+
+<img src="docs/traktorinn-sinfonia.jpg" width="48%">
+
+The sleeve of Guðmundur Steinn Gunnarsson's *Sinfónía* LP on Traktorinn, also laid out with basil.js and printed with a mimeograph.
+
 ---
 
 ## What's here
