@@ -1,11 +1,44 @@
 # basiljs
 
-Generative graphic design scripts for basil.js / Indesign
+Generative graphic design scripts for Adobe InDesign, written with [basil.js](https://basiljs.ch/). Used in teaching graphic design students at the Iceland University of the Arts to treat layout and typography as something you can program.
 
-- Basic text effects 
-  ( most will require text to be selected in order to work )
+<img src="docs/type-effects.jpg" width="48%"> <img src="docs/rotated-frames.jpg" width="48%">
+<img src="docs/layout.jpg" width="48%"> <img src="docs/automated-book.jpg" width="48%">
 
-- Randomised rotated shapes
+*Examples from [`first tests.pdf`](first%20tests.pdf) and [`AutomatedBook2022/example001.pdf`](AutomatedBook2022/example001.pdf): random type effects, randomly rotated text frames, and an automatically generated book.*
 
-- Generative comic
-  ( this requires an indd file to be open which is saved in the comic directory )
+---
+
+## What's here
+
+**Type effects** (single scripts in the top folder). Select a text frame in InDesign, then run one of these to randomise each word or letter:
+
+| Script | Effect |
+|---|---|
+| `RandomBaselineShift.jsx` | Random baseline shift |
+| `RandomLetterSkew.jsx`, `RandomLetterSkewChar.jsx` | Random skew per word or per letter |
+| `RandomLetterSizing.jsx` | Random size |
+| `RandomLetterTracking.jsx` | Random tracking |
+| `RandomFontWorking.jsx` | Random font |
+| `RandomCharacterRotation.jsx` | Random character rotation |
+| `RandomBaselinePlusSkew.jsx`, `RandomBaselineSkewSize.jsx`, `RandomLetterSkewShiftSize*.jsx` | Combinations of the above |
+
+**Layout**
+- `randomRotatedFrames.jsx`: scatters text across randomly sized and rotated frames.
+- `helloworld.jsx`: minimal starting point.
+
+**AutomatedBook2022/**: builds a multi-page book from a JSON file of titles, captions and images (`data/book_content3.json` and `data/images/`). `basicBook.jsx` is the simplest version, `10pageExample.jsx` a fuller one, and `example001.pdf` shows the output.
+
+**comic/**: a generative comic. Open `comic/blank.indd` first, then run `comic_singlePage.jsx` or `comic_multiplePages.jsx`. Panels are filled from the images and text in `comic/data/`.
+
+## Running the scripts
+
+1. Install basil.js following the instructions on [basiljs.ch](https://basiljs.ch/). The scripts expect it in `Documents/basiljs/`, as set by the `#includepath` line at the top of each file.
+2. Open a document in InDesign (for the type effects, select a text frame).
+3. Run the script from InDesign's Scripts panel, or from Visual Studio Code with the ExtendScript debugger.
+
+These scripts were written for basil.js 1.x, which uses the `b.` prefix (`b.text()`, `b.typo()` and so on). basil.js 2 dropped the prefix, so they need small changes to run on it.
+
+## Credits
+
+The book and comic templates build on Golan Levin's *simplebasilbook* example. Everything else is by Sam Rees, 2019–2022.
