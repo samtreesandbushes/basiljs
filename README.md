@@ -39,6 +39,6 @@ Generative graphic design scripts for Adobe InDesign, written with [basil.js](ht
 
 These scripts were written for basil.js 1.x, which uses the `b.` prefix (`b.text()`, `b.typo()` and so on). basil.js 2 dropped the prefix, so they need small changes to run on it.
 
-## Credits
+## Licence and credits
 
-The book and comic templates build on Golan Levin's *simplebasilbook* example. Everything else is by Sam Rees, 2019–2022.
+Scripts by Sam Rees are [MIT](LICENSE) licensed. The book and comic templates build on Golan Levin's *simplebasilbook* example, and the sample text and images in the `data/` folders belong to their authors; full credits are in [CREDITS.md](CREDITS.md).

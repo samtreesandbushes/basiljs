@@ -1,0 +1,19 @@
+# Licences and credits
+
+## Sam's own work
+
+Scripts written by Sam Rees are released under the [MIT License](LICENSE). Use, change and share them freely.
+
+## Work by others
+
+These keep their original authors and licences, and are **not** covered by the MIT License above.
+
+| Files | Credit |
+|---|---|
+| `AutomatedBook2022/basicBook.jsx`, `AutomatedBook2022/10pageExample.jsx`, `comic/comic_singlePage.jsx`, `comic/comic_multiplePages.jsx` | Built on Golan Levin's *simplebasilbook* example. Sam's changes are MIT |
+| All scripts | Run on [basil.js](https://basiljs.ch/), developed at the Basel School of Design |
+| `AutomatedBook2022/data/THIS.txt` | Text "Hver á heima hér?" by Guðmundur Snær Guðmundsson and Bryndís Björgvinsdóttir, used as sample content |
+| `first tests.pdf` | Sample text from the *Non Flowers* project, used to test the type effects |
+| Other files in `AutomatedBook2022/data/` and `comic/data/` | Sample text and images used for testing; they belong to their authors and are not licensed for reuse |
+
+The example PDFs and the images in `docs/` show layouts made by these scripts, but contain the sample text above, so they are shared for illustration only.
