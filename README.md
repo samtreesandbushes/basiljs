@@ -17,6 +17,14 @@ Generative graphic design scripts for Adobe InDesign, written with [basil.js](ht
 
 The sleeve of Guðmundur Steinn Gunnarsson's *Sinfónía* LP on Traktorinn, also laid out with basil.js and printed with a mimeograph.
 
+### Album covers
+
+<img src="docs/covers/stifluhringurinn-cd-02.jpg" width="48%"> <img src="docs/covers/stifluhringurinn-lp-11.jpg" width="48%">
+
+<img src="docs/covers/sinfonia-cd-r.jpg" width="48%">
+
+Hand-made, one-of-a-kind sleeves for Guðmundur Steinn Gunnarsson's albums *Stífluhringurinn* (with Caput Ensemble, 2024), *Landvættirnar fjórar* and *Sinfónía*: clip art, drawings and type collaged and printed with stencil duplicators and spray paint, often over old record sleeves. Above: a *Stífluhringurinn* CD, a *Stífluhringurinn* LP, and the *Sinfónía* CD-R with its title set in shuffled typefaces. All 23 photos are in [`docs/covers`](docs/covers).
+
 ---
 
 ## What's here
